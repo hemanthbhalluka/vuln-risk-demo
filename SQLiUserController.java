@@ -5,7 +5,7 @@ package com.demo.app.controller;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RequestParam ;
 // [REFACTOR END]
 // ────────────────────────────────────────────────────────────
 // [REFACTOR] QUALITY (HIGH): The import statement uses a wildcard ('*'), which is against best practices as it can lead to unnece
